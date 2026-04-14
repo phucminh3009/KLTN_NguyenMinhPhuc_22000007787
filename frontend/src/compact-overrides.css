@@ -1,0 +1,401 @@
+:root {
+  --compact-card-radius: 22px;
+}
+html { font-size: 15px; }
+body { line-height: 1.45; }
+.container { width: min(1320px, calc(100vw - 28px)); }
+.market-topline { display: none; }
+.market-header { position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: rgba(247,250,255,.92); border-bottom: 1px solid rgba(192,205,229,.65); }
+.market-header__inner { min-height: 74px; gap: 16px; }
+.market-brand__logo, .saas-brand__logo, .saas-avatar { width: 48px; height: 48px; }
+.market-nav__link { min-height: 42px; padding: 10px 14px; font-size: .98rem; }
+.button, .button-compact { min-height: 42px; padding: 11px 18px; font-size: .95rem; }
+.saas-shell { gap: 18px; padding: 18px; }
+.saas-sidebar { width: 272px; padding: 16px; gap: 14px; border-radius: 24px; }
+.saas-brand, .saas-profile-card, .saas-nav__link, .saas-topbar, .saas-focusbar, .card, .portal-panel,
+.provider-services-clean-stat, .provider-services-clean-list-item, .provider-services-clean-preview-card,
+.provider-services-clean-detail-panel, .provider-services-clean-list-panel, .provider-services-clean-summary,
+.provider-services-clean-toolbar, .provider-services-clean-hero, .pm-rich-card, .pm-staff-card,
+.pm-detail-hero__summary, .pm-detail-hero__media, .pm-detail-thumb-card, .portal-chat-center__hero,
+.portal-chat-center__compose, .portal-chat-center__threads, .portal-chat-center__detail {
+  border-radius: var(--compact-card-radius) !important;
+}
+.saas-nav__link { min-height: 46px; padding: 10px 12px; }
+.saas-topbar { padding: 18px 20px; min-height: 92px; }
+.saas-topbar h1 { font-size: clamp(1.55rem,1.8vw,2rem); margin-bottom: 2px; }
+.saas-topbar p { max-width: 680px; font-size: .98rem; }
+.saas-focusbar { padding: 10px 12px; gap: 10px; }
+.saas-focusbar__item { min-height: 54px; padding: 12px 14px; }
+.card, .portal-panel { padding: 18px; }
+.workspace-modal__body, .workspace-modal__content, .modal__content { max-height: min(90vh, 840px); }
+.portal-table th, .portal-table td, .data-table th, .data-table td { padding-top: 10px; padding-bottom: 10px; }
+.provider-services-clean-hero h1, .portal-chat-center__hero h2, .pm-detail-hero__summary h1 { font-size: clamp(1.75rem, 2vw, 2.35rem); line-height: 1.12; }
+.portal-chat-center__messages { max-height: 420px; }
+.portal-chat-center__thread-list { max-height: 520px; }
+.portal-chat-center__thread-item, .portal-chat-center__contact-chip, .provider-services-clean-list-item { padding: 14px; }
+.pm-detail-hero__main-image, .provider-services-clean-preview-image, .provider-services-clean-image-preview { object-fit: cover; object-position: center; }
+@media (max-width: 1100px) {
+  .saas-shell { padding: 14px; }
+  .saas-sidebar { width: 250px; padding: 14px; }
+  .market-header__inner { min-height: 66px; }
+}
+@media (max-width: 860px) {
+  html { font-size: 14px; }
+  .container { width: min(100vw - 18px, 1320px); }
+  .market-header { position: static; }
+  .market-header__inner, .saas-topbar, .portal-chat-center__hero, .provider-services-clean-hero { padding: 16px; }
+  .saas-shell { padding: 10px; gap: 12px; }
+}
+
+
+/* Final cleanup: remove all intro heroes / page-opening banners */
+.saas-topbar,
+.saas-focusbar,
+.pm-home-hero,
+.pm-services-hero,
+.pm-detail-hero,
+.partner-premium-hero,
+.about-premium-hero,
+.blog-premium-hero,
+.faq-premium-hero,
+.lhs-contact-hero,
+.pps-hero,
+.portal-chat-center__hero,
+.portal-notify-hero,
+.customer-overview-clean__hero,
+.customer-bookings-clean__hero,
+.customer-payments-clean__hero,
+.customer-support-clean__hero,
+.customer-profile-hub-hero,
+.customer-notifications-refined__hero,
+.provider-clean-hero,
+.provider-bookings-clean-hero,
+.provider-customers-hero,
+.provider-finance-clean-hero,
+.provider-leave-hero,
+.provider-notifications-clean-hero,
+.provider-profile-v3-hero,
+.provider-promotions-clean-hero,
+.provider-reports-clean-hero,
+.provider-resources-clean-hero,
+.provider-services-clean-hero,
+.provider-staff-clean-hero,
+.psched-hero,
+.staff-overview-clean__hero,
+.staff-bookings-clean__hero,
+.staff-attendance-clean__hero,
+.staff-profile-clean__hero,
+.staff-schedules-clean-hero,
+.staff-notifications-clean-hero,
+.admin-hq-hero,
+.admin-calendar-command-hero,
+.admin-application-pro-hero,
+.admin-content-hero,
+.admin-leads-v2-hero,
+.admin-partners-redesign-hero,
+.admin-hero-panel,
+.dashboard-hero,
+.dashboard-hero-rich,
+.compact-dashboard-hero {
+  display: none !important;
+}
+
+.saas-main,
+.saas-content,
+.saas-content--heroless {
+  padding-top: 0 !important;
+}
+
+.saas-content--heroless {
+  display: grid;
+  gap: 16px;
+}
+
+.market-page,
+.pm-home-v2,
+.pm-services-page,
+.pm-detail-page,
+.pps-page,
+.about-premium-page,
+.blog-premium-page,
+.faq-premium-page,
+.partner-premium-page,
+.lhs-contact-page {
+  padding-top: 12px;
+}
+
+.market-page > .container:first-child,
+.pm-detail-page > .container:first-child,
+.saas-content > *:first-child {
+  margin-top: 0 !important;
+}
+
+.card + .card,
+.portal-panel + .portal-panel,
+.saas-content > * + * {
+  margin-top: 0;
+}
+
+
+/* Restore compact portal utility bar */
+.saas-portalbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border: 1px solid rgba(193, 209, 235, 0.82);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 24px rgba(31, 62, 112, 0.06);
+}
+
+.saas-portalbar__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.saas-portalbar__meta strong {
+  color: #18325d;
+  font-size: 1rem;
+}
+
+.saas-portalbar__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(49, 100, 255, 0.08);
+  color: #2d57c4;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.saas-portalbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.saas-portalbar__link {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .saas-portalbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .saas-portalbar__meta,
+  .saas-portalbar__actions {
+    width: 100%;
+  }
+
+  .saas-portalbar__actions .button {
+    width: 100%;
+  }
+}
+
+/* Auth layout cleanup for real-product feel */
+.auth-layout-pro--clean {
+  min-height: 100vh;
+  padding: 20px clamp(18px, 2vw, 28px);
+  background:
+    radial-gradient(circle at top left, rgba(63, 112, 255, 0.16), transparent 26%),
+    radial-gradient(circle at bottom right, rgba(12, 28, 78, 0.2), transparent 28%),
+    linear-gradient(135deg, #12367d 0%, #1946a1 40%, #1f57c7 100%);
+}
+
+.auth-panel-pro--clean {
+  width: min(1380px, 100%);
+  min-height: calc(100vh - 40px);
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(420px, 500px);
+  gap: 20px;
+  border-radius: 28px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(8, 24, 63, 0.38);
+  box-shadow: 0 28px 60px rgba(7, 16, 45, 0.24);
+  backdrop-filter: blur(8px);
+}
+
+.auth-copy-pro--clean {
+  min-height: 100%;
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(30, 67, 161, 0.94), rgba(24, 56, 138, 0.94));
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+}
+
+.auth-copy-pro__stack {
+  gap: 22px;
+}
+
+.auth-copy-pro__hero h1 {
+  margin: 0;
+  max-width: 11ch;
+  color: #ffffff;
+  font-size: clamp(2.7rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.auth-copy-pro__hero p {
+  margin: 16px 0 0;
+  max-width: 680px;
+  color: rgba(235, 242, 255, 0.86);
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.75;
+}
+
+.auth-copy-grid--clean {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.auth-bullet--clean {
+  min-height: 132px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.08);
+  box-shadow: none;
+}
+
+.auth-bullet--clean strong {
+  color: #ffffff;
+}
+
+.auth-bullet--clean p {
+  color: rgba(235, 242, 255, 0.82);
+}
+
+.auth-highlight-strip--clean {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.auth-highlight-strip--clean span {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.1);
+  color: #eff4ff;
+}
+
+.auth-card-pro--clean {
+  min-height: 100%;
+  padding: 22px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.98);
+  border: 1px solid rgba(213, 223, 242, 0.9);
+  box-shadow: 0 18px 44px rgba(7, 16, 45, 0.12);
+}
+
+.auth-form-login-real {
+  height: 100%;
+  gap: 16px;
+}
+
+.auth-form-login-real__head h2 {
+  margin: 0;
+  font-size: clamp(2rem, 2.4vw, 2.4rem);
+  line-height: 1.05;
+}
+
+.auth-form-login-real__head p {
+  margin-top: 10px;
+  max-width: 42ch;
+}
+
+.auth-form-login-real .button.primary.wide {
+  min-height: 58px;
+}
+
+.auth-quick-login-real--full {
+  margin-top: 4px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #f7f9ff;
+  border: 1px solid #dbe4f6;
+}
+
+.auth-quick-login-real__head {
+  gap: 6px;
+}
+
+.auth-quick-login-real__summary {
+  margin-top: 10px;
+}
+
+.auth-quick-login-real__section + .auth-quick-login-real__section {
+  margin-top: 12px;
+}
+
+.auth-quick-login-real__list {
+  gap: 10px;
+}
+
+.auth-quick-login-real__item {
+  padding: 12px 14px;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+@media (max-width: 1180px) {
+  .auth-panel-pro--clean {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .auth-copy-pro--clean,
+  .auth-card-pro--clean {
+    min-height: auto;
+  }
+
+  .auth-copy-pro__hero h1 {
+    max-width: 14ch;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-layout-pro--clean {
+    padding: 12px;
+  }
+
+  .auth-panel-pro--clean {
+    padding: 12px;
+    gap: 12px;
+    border-radius: 20px;
+  }
+
+  .auth-copy-pro--clean,
+  .auth-card-pro--clean {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .auth-copy-grid--clean {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-copy-pro__hero h1 {
+    font-size: clamp(2.1rem, 8vw, 3rem);
+    max-width: none;
+  }
+}
+

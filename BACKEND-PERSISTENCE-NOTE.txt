@@ -1,0 +1,5 @@
+Lưu ý để dữ liệu không bị mất:
+- Không xóa file backend/lichhenso.db nếu bạn muốn giữ toàn bộ dữ liệu đã sửa.
+- Không xóa thư mục backend/uploads nếu bạn muốn giữ toàn bộ ảnh đã tải lên.
+- Bản zip cập nhật này KHÔNG kèm file lichhenso.db để tránh ghi đè dữ liệu cũ của bạn.
+- Nếu bạn chép đè source mới lên project cũ, hãy giữ nguyên backend/lichhenso.db và backend/uploads.

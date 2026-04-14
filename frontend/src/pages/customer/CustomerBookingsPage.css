@@ -1,0 +1,114 @@
+.customer-bookings-polished .customer-bookings-clean__hero {
+  gap: 18px;
+}
+
+.customer-bookings-polished__hero {
+  border-color: rgba(194, 208, 235, 0.72);
+}
+
+.customer-bookings-polished__spotlight {
+  background: linear-gradient(180deg, rgba(247, 250, 255, 0.98), rgba(241, 246, 255, 0.96));
+}
+
+.customer-bookings-polished__filters {
+  padding-bottom: 14px;
+}
+
+.customer-bookings-polished__workspace {
+  align-items: start;
+}
+
+.customer-bookings-polished__list-panel,
+.customer-bookings-polished__detail-panel {
+  min-height: 720px;
+}
+
+.customer-bookings-polished__list-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.customer-bookings-polished__newest-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f6f8ff, #edf2ff);
+  border: 1px solid rgba(192, 208, 235, 0.9);
+  color: #5c7090;
+  font-weight: 700;
+}
+
+.customer-bookings-polished__list-scroll {
+  flex: 1;
+  max-height: 690px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.customer-bookings-polished__list-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.customer-bookings-polished__list-scroll::-webkit-scrollbar-thumb {
+  background: rgba(111, 132, 169, 0.36);
+  border-radius: 999px;
+}
+
+.customer-bookings-polished .customer-bookings-clean__row {
+  border-radius: 24px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.customer-bookings-polished .customer-bookings-clean__row:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 26px rgba(35, 72, 132, 0.08);
+}
+
+.customer-bookings-polished .customer-bookings-clean__row.active {
+  border-color: rgba(73, 115, 237, 0.46);
+  box-shadow: 0 16px 28px rgba(38, 82, 203, 0.12);
+}
+
+.customer-bookings-polished__detail-panel {
+  position: sticky;
+  top: 18px;
+}
+
+.customer-bookings-polished .customer-bookings-clean__detail-grid,
+.customer-bookings-polished .customer-bookings-clean__money-block {
+  gap: 14px;
+}
+
+.customer-bookings-polished .customer-bookings-clean__helper-box {
+  background: linear-gradient(180deg, rgba(247, 250, 255, 0.96), rgba(242, 246, 255, 0.96));
+  border: 1px solid rgba(196, 209, 234, 0.82);
+}
+
+@media (max-width: 1180px) {
+  .customer-bookings-polished__detail-panel {
+    position: static;
+  }
+
+  .customer-bookings-polished__list-panel,
+  .customer-bookings-polished__detail-panel {
+    min-height: unset;
+  }
+
+  .customer-bookings-polished__list-scroll {
+    max-height: 560px;
+  }
+}
+
+@media (max-width: 720px) {
+  .customer-bookings-polished__newest-note {
+    width: 100%;
+  }
+
+  .customer-bookings-polished__list-scroll {
+    max-height: 460px;
+    padding-right: 2px;
+  }
+}

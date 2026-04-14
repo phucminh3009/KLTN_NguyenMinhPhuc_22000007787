@@ -1,0 +1,241 @@
+.portal-chat-center {
+  gap: 16px;
+}
+
+.portal-chat-center__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+  gap: 16px;
+}
+
+.portal-chat-center__hero-copy h2 {
+  margin: 6px 0 8px;
+}
+
+.portal-chat-center__hero-actions,
+.portal-chat-center__reply-actions,
+.portal-chat-center__upload-actions,
+.portal-chat-center__thread-badges,
+.portal-chat-center__booking-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.portal-chat-center__hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.portal-chat-center__metric {
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 14px;
+  background: rgba(255,255,255,0.9);
+}
+
+.portal-chat-center__metric strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 1.25rem;
+}
+
+.portal-chat-center__metric small,
+.portal-chat-center__booking-card p,
+.portal-chat-center__thread-item p,
+.portal-chat-center__thread-item small,
+.portal-chat-center__detail-head p {
+  color: var(--muted-text);
+}
+
+.portal-chat-center__layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1fr) minmax(420px, 1.25fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.portal-chat-center__compose,
+.portal-chat-center__threads,
+.portal-chat-center__detail {
+  display: grid;
+  gap: 14px;
+}
+
+.portal-chat-center__filters,
+.portal-chat-center__compose-form {
+  display: grid;
+  gap: 10px;
+}
+
+.portal-chat-center__contacts,
+.portal-chat-center__thread-list,
+.portal-chat-center__messages {
+  display: grid;
+  gap: 10px;
+  min-height: 0;
+}
+
+.portal-chat-center__thread-list,
+.portal-chat-center__messages,
+.portal-chat-center__contacts {
+  max-height: 560px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.portal-chat-center__contact-chip,
+.portal-chat-center__thread-item {
+  text-align: left;
+  width: 100%;
+  border: 1px solid var(--border-color);
+  background: rgba(255,255,255,0.94);
+  border-radius: 18px;
+  padding: 12px 13px;
+  display: grid;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.portal-chat-center__contact-chip.is-active,
+.portal-chat-center__thread-item.is-active {
+  border-color: rgba(53, 96, 228, 0.45);
+  box-shadow: 0 10px 26px rgba(31, 80, 204, 0.1);
+}
+
+.portal-chat-center__thread-head,
+.portal-chat-center__panel-head,
+.portal-chat-center__detail-head,
+.portal-chat-center__thread-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.portal-chat-center__counter {
+  font-size: 0.9rem;
+  color: var(--muted-text);
+}
+
+.portal-chat-center__unread-dot {
+  min-width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.portal-chat-center__booking-line {
+  color: var(--brand-color);
+}
+
+.portal-chat-center__booking-card {
+  border: 1px solid rgba(53, 96, 228, 0.16);
+  background: rgba(236, 242, 255, 0.7);
+  border-radius: 18px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.portal-chat-center__messages {
+  max-height: 520px;
+  padding: 6px 6px 6px 0;
+}
+
+.portal-chat-center__message {
+  display: flex;
+}
+
+.portal-chat-center__message.is-mine {
+  justify-content: flex-end;
+}
+
+.portal-chat-center__message-bubble {
+  max-width: min(78%, 520px);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,0.96);
+  display: grid;
+  gap: 6px;
+}
+
+.portal-chat-center__message.is-mine .portal-chat-center__message-bubble {
+  background: rgba(238, 243, 255, 0.96);
+  border-color: rgba(53, 96, 228, 0.28);
+}
+
+.portal-chat-center__message-image,
+.portal-chat-center__image-preview {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+  width: fit-content;
+}
+
+.portal-chat-center__message-image img,
+.portal-chat-center__image-preview img {
+  width: 180px;
+  max-width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  object-fit: cover;
+  background: #f8fafc;
+}
+
+.portal-chat-center__reply {
+  display: grid;
+  gap: 10px;
+}
+
+.portal-chat-center__detail-meta {
+  display: grid;
+  gap: 4px;
+  justify-items: end;
+}
+
+.portal-chat-center__empty-detail {
+  min-height: 340px;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 1180px) {
+  .portal-chat-center__hero,
+  .portal-chat-center__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-chat-center__hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .portal-chat-center__hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-chat-center__thread-head,
+  .portal-chat-center__panel-head,
+  .portal-chat-center__detail-head,
+  .portal-chat-center__thread-meta,
+  .portal-chat-center__booking-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .portal-chat-center__message-bubble {
+    max-width: 100%;
+  }
+}
